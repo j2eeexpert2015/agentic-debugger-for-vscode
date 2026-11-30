@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+.vscode-test/
+*.vsix
+# Copied in by scripts/copy-assets.mjs from this repository's Maven build
+server/
+media/activity/
+
+# Machine settings of the VS Code try-out
+try-out.properties
