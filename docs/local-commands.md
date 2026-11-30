@@ -32,6 +32,11 @@ cd /d C:\All_GitHub_Desktop\agentic-debugger-for-vscode && tar -xf "%USERPROFILE
 cd /d C:\All_GitHub_Desktop\agentic-debugger-for-vscode\extension && copy try-out.properties.example try-out.properties && notepad try-out.properties
 ```
 
+**1d. After cloning on another machine: build and install the extension from the checkout** (needs 1c first).
+```
+cd /d C:\All_GitHub_Desktop\agentic-debugger-for-vscode && call extension\scripts\try-out.cmd
+```
+
 ## 2. Tests
 
 **2a. Java unit tests** (`report`, `mcp-server`; no IDE needed).
